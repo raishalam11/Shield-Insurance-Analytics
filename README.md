@@ -25,7 +25,8 @@ The Power BI dashboard consists of three interactive analytical pages, supported
 
 ### 1. General Overview
 
-![General Overview](https://github.com/AlishaMahanty/Shield-Insurance-Analytics/raw/main/Dashboard_images/Overview.png)
+![General Overview](https://github.com/raishalam11/Shield-Insurance-Analytics/blob/main/Dashboard_images/General_View.png)
+
 
 Provides a high-level overview of Shield Insurance's overall business performance through key performance indicators and customer segmentation.
 
@@ -49,7 +50,7 @@ Provides a high-level overview of Shield Insurance's overall business performanc
 
 ### 2. Sales Mode Analysis
 
-![Sales Mode Analysis](https://github.com/AlishaMahanty/Shield-Insurance-Analytics/raw/main/Dashboard_images/Sales%20Mode.png)
+![Sales Mode Analysis](https://github.com/raishalam11/Shield-Insurance-Analytics/blob/main/Dashboard_images/Sales_View.png)
 
 Evaluates the contribution of different sales channels to customer acquisition and revenue generation, helping management understand channel effectiveness.
 
@@ -71,7 +72,7 @@ Evaluates the contribution of different sales channels to customer acquisition a
 
 ### 3. Age Group Analysis
 
-![Age Group Analysis](https://github.com/AlishaMahanty/Shield-Insurance-Analytics/raw/main/Dashboard_images/Age%20Group.png)
+![Age Group Analysis](https://github.com/raishalam11/Shield-Insurance-Analytics/blob/main/Dashboard_images/Age_Group.png)
 
 Provides a deeper understanding of customer demographics, age-wise policy preferences, sales channel behavior, and estimated settlement patterns.
 
@@ -131,10 +132,11 @@ Working on this project strengthened my practical understanding of business inte
 
 Explore the dashboard and supporting project materials:
 
-- 🚀 **[Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMmZiNzkwMzItNGU1MS00OWUwLTgyYTEtN2FjODlhNWZiMWE2IiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)**
-- 📊 **[Project Insights Presentation](https://www.linkedin.com/feed/update/urn:li:activity:7469599093032566784/)**
-- 💼 **[LinkedIn Project Post](https://www.linkedin.com/feed/update/urn:li:activity:7465309417283166208/)**
-- 📄 **[Dashboard Design Mockup (PDF)](https://github.com/AlishaMahanty/Shield-Insurance-Analytics/blob/main/Dashboard_MockUp.pdf)**
+- 🚀 **[Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2E3N2Y4ZmQtOTdjYS00YmJlLTk4YzAtNmIxOTMyOGMxYjViIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9
+)**
+- 📊 **[Project Insights Presentation]([https://www.linkedin.com/feed/update/urn:li:activity:7469599093032566784/](https://lnkd.in/p/ggTB9H3j)**
+- 💼 **[LinkedIn Project Post](https://lnkd.in/p/ggTB9H3j)**
+- 📄 **[Dashboard Design Mockup (PDF)](https://##)**
 
 ## 🎓 Internship & Project Context
 
@@ -148,7 +150,7 @@ Through this project, I gained practical experience in transforming business req
 
 ## 👨‍💻 About the Analyst
 
-**Md. Raish Alam | Data Analyst**
+**Md Raish Alam | Data Analyst**
 
 Passionate about transforming raw data into meaningful insights and solving business problems through data analytics and visualization.
 
