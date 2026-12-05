@@ -134,7 +134,7 @@ Explore the dashboard and supporting project materials:
 
 - 🚀 **[Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiM2E3N2Y4ZmQtOTdjYS00YmJlLTk4YzAtNmIxOTMyOGMxYjViIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9
 )**
-- 📊 **[Project Insights Presentation]([https://www.linkedin.com/feed/update/urn:li:activity:7469599093032566784/](https://lnkd.in/p/ggTB9H3j)**
+- 📊 **[Project Insights Presentation]((https://lnkd.in/p/ggTB9H3j))**
 - 💼 **[LinkedIn Project Post](https://lnkd.in/p/ggTB9H3j)**
 - 📄 **[Dashboard Design Mockup (PDF)](https://##)**
 
