@@ -25,7 +25,7 @@ The Power BI dashboard consists of three interactive analytical pages, supported
 
 ### 1. General Overview
 
-![General Overview](https://github.com/raishalam11/Shield-Insurance-Analytics/blob/main/Dashboard_images/General_View.png)
+![General Overview](https://github.com/raishalam11/Shield-Insurance-Analytics/blob/main/Dashboard_images/Overview.png)
 
 
 Provides a high-level overview of Shield Insurance's overall business performance through key performance indicators and customer segmentation.
