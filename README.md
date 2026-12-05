@@ -136,7 +136,7 @@ Explore the dashboard and supporting project materials:
 )**
 - 📊 **[Project Insights Presentation](https://lnkd.in/p/ggTB9H3j)**
 - 💼 **[LinkedIn Project Post](https://lnkd.in/p/ggTB9H3j)**
-- 📄 **[Dashboard Design Mockup (PDF)](https://##)**
+- 📄 **[Dashboard Design Mockup (PDF)](https://github.com/raishalam11/Shield-Insurance-Analytics/blob/main/Dashboard_images/SheildInsurance_Project.pdf)**
 
 ## 🎓 Internship & Project Context
 
